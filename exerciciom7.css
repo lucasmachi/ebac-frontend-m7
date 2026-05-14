@@ -1,0 +1,91 @@
+/*CSS RESET*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    display: flex; /*pra centralizar o container*/
+    background-color: #252555; 
+    justify-content: center; /*centraliza na horizontal*/
+    align-items: center;     /*centraliza na vertical*/
+    min-height: 100vh;       /*ocupa a tela toda*/
+    margin: 0;
+    text-align: center; /*pra centralizar o texto do container*/
+}
+
+.container {
+  width: 400px;
+  background: rgba(30, 82, 146, 0.15);
+  border-radius: 16px;
+  padding: 40px;
+  backdrop-filter: blur(10px); /*da um efeito tipo de vidro*/
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+h1 {
+    margin-top: 30px;
+    margin-bottom: 50px;
+    color: #ca852a;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', sans-serif;
+    font-size: 45px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+#valorpago {
+    padding: 10px;
+    width: 100%; /*pro input ocupar toda a largura do container*/
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    color: white;
+    text-align: center;
+    font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: none;
+  background: #ca852a;
+  color: white;
+  cursor: pointer; /*setinha do mouse vira mãozinha*/
+  font-size: 18px;
+  transition: transform 0.2s ease; /*animação pro hover*/
+}
+
+button:hover {
+  background: #b06c1e; 
+  transform: scale(1.05); /*efeito de aumentar quando o mouse passa por cima*/
+}
+
+p{
+    color: rgba(255, 255, 255, 0.5);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield; /*isso tira no firefox os spinners - setinhas do input*/
+}
+
+/* no Chrome, Safari e Edge */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
